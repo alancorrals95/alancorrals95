@@ -15,7 +15,6 @@ then keeping them alive.
 |---|---|
 | **[self-hosted-vps-stack](https://github.com/alancorrals95/self-hosted-vps-stack)** | A production self-hosting setup on one VPS. Reverse proxy, workflow automation, remote desktop, encrypted off-site backups with a **tested** restore — and exactly two ports open to the internet. |
 | **[cyberpanel-es](https://github.com/alancorrals95/cyberpanel-es)** | Complete Spanish locale for CyberPanel 3.0.3. 3,303 messages, zero untranslated, zero fuzzy, plus the tooling to regenerate it after an upgrade. |
-| **[planeos](https://github.com/alancorrals95/planeos)** | An operating system for a small company: goals, CRM, chat, live meetings, time tracking. Vanilla JS + Supabase, no build step, RLS on every table. |
 | **[aguamap](https://github.com/alancorrals95/aguamap)** | Billing and collections for a municipal water utility. Contracts, metered charges, multi-register payments, and the debtor and till reports an office runs on. |
 | **[zk9500-bridge](https://github.com/alancorrals95/zk9500-bridge)** | A small Windows service that puts a ZKTeco fingerprint reader behind three JSON endpoints, so your app never touches the native SDK. |
 
